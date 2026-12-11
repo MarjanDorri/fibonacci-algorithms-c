@@ -1,5 +1,3 @@
-# fibonacci-algorithms-c
-Implementation and comparison of recursive and iterative Fibonacci algorithms in C.
 # Fibonacci Algorithms in C
 
 An academic project implementing and comparing recursive and iterative approaches to calculating Fibonacci numbers in C.
